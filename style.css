@@ -332,3 +332,8 @@ ul.crosses li::after { transform: rotate(-45deg); }
   .site-head, .skip { display: none; }
   body { background: #fff; color: #000; }
 }
+
+/* Join the test: steps and notes */
+.closing .join-steps { text-align: left; max-width: 34rem; margin: 1rem auto 0; padding-left: 1.4rem; }
+.closing .join-steps li { margin: .35rem 0; }
+.closing .join-note, .closing .lead + .small, .closing .join-steps + .small { margin-top: .9rem; }
